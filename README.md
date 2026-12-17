@@ -1,16 +1,15 @@
 ![Chenzhen Zou · Open to internships in AI agents, machine learning and networks](assets/orbit.png)
 
-**邹晨振**，中国科学院大学 上海高等研究院 攻读电子信息硕士，研一。 [LinkedIn](https://www.linkedin.com/in/chenzhen-zou) · [English](README.en.md)
+我是**邹晨振**，在中国科学院大学上海高等研究院攻读电子信息硕士，本科毕业于郑州大学通信工程专业。 [LinkedIn](https://www.linkedin.com/in/chenzhen-zou) · [English](README.en.md)
 
-**正在找实习** · AI Agent 开发、AI 工作流自动化、机器学习模型训练与优化、通信资源分配优化
+**正在寻找 AI Agent 和大模型应用开发实习。** 我关注 Agent 如何检索资料、调用工具，以及如何用程序检查生成结果。
 
 ## AI Agent 与自动化工作流
 
-我为论文排版和答辩做了两个 Agent Skill，合计获得 **350+ GitHub Stars**。
+我独立开发并开源了两项用于论文排版和答辩的 Agent Skills，合计获得 **370+ GitHub Stars**。Agent 负责理解论文内容和模板要求，再调用 Python 脚本生成可编辑文件并检查排版。
 
-- **[答辩 PPT 生成](https://github.com/zouchenzhen/thesis-defense-pptx-skill)** · Agent 读论文和模板，Python 脚本负责文件生成和格式检查。从 PDF 或 LaTeX 提取内容，沿用指定模板生成可编辑的 PPTX，逐页检查文字溢出和旧模板残留。[查看生成效果](https://github.com/zouchenzhen/thesis-defense-pptx-skill#一分钟看效果)
+- **[答辩 PPT 生成](https://github.com/zouchenzhen/thesis-defense-pptx-skill)** · 从 PDF 或 LaTeX 提取内容，沿用指定模板生成可编辑的 PPTX，逐页检查文字溢出和旧模板残留。[查看生成效果](https://github.com/zouchenzhen/thesis-defense-pptx-skill#一分钟看效果)
 - **[Word 论文排版](https://github.com/zouchenzhen/docx-template-translator-skill)** · 将标题、公式和图表映射到指定模板，更新目录与页码，检查多级编号和引用。[与 Pandoc 直接转换对比](https://github.com/zouchenzhen/docx-template-translator-skill#一分钟看效果)
-- **[短剧分镜与提示词](https://github.com/zouchenzhen/short-drama-prompt-director)** · 把剧本拆成镜头卡和视频提示词，记录跨镜头的连续性要求，自动检查片段时长。[看一个 8 秒分镜示例](https://github.com/zouchenzhen/short-drama-prompt-director/blob/main/examples/rain_cinema_expected_outline.md)
 
 ## 机器学习与通信网络
 
