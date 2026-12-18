@@ -2,11 +2,11 @@
 
 我是**邹晨振**，在中国科学院大学上海高等研究院攻读电子信息硕士，本科毕业于郑州大学通信工程专业。 [LinkedIn](https://www.linkedin.com/in/chenzhen-zou) · [English](README.en.md)
 
-**正在寻找 AI Agent 和大模型应用开发实习。** 我关注 Agent 如何检索资料、调用工具，以及如何用程序检查生成结果。
+**正在寻找 AI Agent 和大模型应用开发实习。
 
 ## AI Agent 与自动化工作流
 
-我独立开发并开源了两项用于论文排版和答辩的 Agent Skills，合计获得 **370+ GitHub Stars**。Agent 负责理解论文内容和模板要求，再调用 Python 脚本生成可编辑文件并检查排版。
+我独立开发并开源了两项用于论文排版和答辩的 Skills，合计获得 **370+ GitHub Stars**。Agent 负责理解论文内容和模板要求，再调用 Python 脚本生成可编辑文件并检查排版。
 
 - **[答辩 PPT 生成](https://github.com/zouchenzhen/thesis-defense-pptx-skill)** · 从 PDF 或 LaTeX 提取内容，沿用指定模板生成可编辑的 PPTX，逐页检查文字溢出和旧模板残留。[查看生成效果](https://github.com/zouchenzhen/thesis-defense-pptx-skill#一分钟看效果)
 - **[Word 论文排版](https://github.com/zouchenzhen/docx-template-translator-skill)** · 将标题、公式和图表映射到指定模板，更新目录与页码，检查多级编号和引用。[与 Pandoc 直接转换对比](https://github.com/zouchenzhen/docx-template-translator-skill#一分钟看效果)
