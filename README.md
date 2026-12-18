@@ -1,6 +1,6 @@
 ![Chenzhen Zou · Open to internships in AI agents, machine learning and networks](assets/orbit.png)
 
-我是**邹晨振**，在中国科学院大学上海高等研究院攻读电子信息硕士，本科毕业于郑州大学通信工程专业。 [LinkedIn](https://www.linkedin.com/in/chenzhen-zou) · [English](README.en.md)
+我是**邹晨振**，在中国科学院大学（双一流）上海高等研究院攻读电子信息硕士，本科毕业于郑州大学（双一流 211）通信工程专业。 [LinkedIn](https://www.linkedin.com/in/chenzhen-zou) · [English](README.en.md)
 
 **正在寻找 AI Agent 和大模型应用开发实习。
 
